@@ -1,4 +1,4 @@
-# QNX_HACK_2026_Wire_Wizards
+
 
 ## 📌 Overview
 
@@ -69,10 +69,9 @@ make
 
 ## 👨‍💻 Team
 
-* K. Vamshi
-* M. Bhavanesh
+* Jaipreeth
 * PVNM Yashasvi
-* Wire Wizards Team
+
 
 ---
 
